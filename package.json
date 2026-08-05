@@ -1,0 +1,7 @@
+{
+  "name": "dpn.dpn",
+  "version": "0.8.1",
+  "displayName": "DPVR Unity Plugin",
+  "description": "DPVR (Deepoon) Unity integration plugin.",
+  "unity": "2021.3"
+}

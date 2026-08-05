@@ -1,0 +1,20 @@
+{
+    "name": "dpn.Editor",
+    "rootNamespace": "",
+    "references": [
+        "GUID:3d84a650ac1b06149b9e4ecea1dc13c1"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": true,
+    "precompiledReferences": [
+        "UnityEditor.dll"
+    ],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}
